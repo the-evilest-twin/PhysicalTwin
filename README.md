@@ -5,6 +5,10 @@
 **Platform:** LEGO Mindstorms EV3  
 **Software:** Pybricks MicroPython 2.0
 
+
+## 0. Behavior
+![Behavior Image](docs/PhysicalTwinBehavior.png)
+
 ## 1. Naming Convention
 
 All signals shall use `snake_case`.
