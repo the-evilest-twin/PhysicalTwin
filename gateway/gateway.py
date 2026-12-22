@@ -14,7 +14,6 @@ from pybricks.messaging import BluetoothMailboxClient, TextMailbox
 # This is the ADDRESS of the EV3, find it through:
 # open Device Manager, expand Bluetooth, right-click the device, select Properties > Details, and pick Bluetooth Device Address
 EV3_ADDRESS = "12:34:56:78:90:AB"
-EV3_ADDRESS = "78:DB:2F:1C:47:76"
 
 #TODO: replace with actual backend URL
 BACKEND_URL = "http://localhost:8000"
